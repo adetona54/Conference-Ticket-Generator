@@ -1,0 +1,280 @@
+@import url("https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 20px;
+  font-family: "Inconsolata", monospace;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.container {
+  background-image: url(assets/images/pattern-circle.svg),
+    url(assets/images/pattern-squiggly-line-top.svg),
+    url(assets/images/pattern-lines.svg), url(assets/images/pattern-circle.svg),
+    url(assets/images/pattern-squiggly-line-bottom-desktop.svg),
+    url(assets/images/background-desktop.png);
+  background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat,
+    no-repeat;
+  background-position: 50px -60px, calc(100% - 20px) 20px, center,
+    calc(100% + 70px) 50%, left bottom, center;
+  background-size: 200px, 400px, auto, 150px, 800px, cover;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  margin: 24px 0 48px 0;
+}
+
+h1 {
+  color: hsl(0, 0%, 100%);
+  font-size: 48px;
+  max-width: 720px;
+  text-align: center;
+}
+
+p {
+  font-size: 20px;
+  color: hsl(252, 6%, 83%);
+}
+
+.heading-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 38px;
+  gap: 16px;
+}
+
+.heading-text p {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.upload-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  background-color: hsla(252, 6%, 83%, 0.08);
+  padding: 24px 48px 24px 48px;
+  border: 2px dotted hsla(252, 6%, 83%, 0.3);
+  border-radius: 12px;
+  cursor: pointer;
+  margin: 12px 0 12px 0;
+}
+
+.upload-container:active {
+  outline: 0;
+
+  outline: 2px solid hsl(252, 6%, 83%);
+  outline-offset: 2px;
+}
+
+#upload {
+  width: 32px;
+  height: auto;
+  background-color: hsla(252, 6%, 83%, 0.3);
+  padding: 6px;
+  border-radius: 25%;
+}
+
+#imageUpload {
+  display: none;
+  visibility: none;
+}
+
+.info {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-bottom: 20px;
+}
+
+.info p {
+  font-size: 12px;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  max-width: 520px;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.input-wrapper label {
+  font-size: 20px;
+  color: hsl(252, 6%, 83%);
+}
+
+.input-wrapper input {
+  padding: 12px;
+  background-color: hsla(245, 19%, 35%, 0.322);
+  border: 1px solid hsla(252, 6%, 83%, 0.3);
+  border-radius: 8px;
+  color: hsl(252, 6%, 83%);
+}
+
+.input-wrapper input:hover {
+  cursor: pointer;
+  background-color: hsla(252, 6%, 83%, 0.3);
+}
+
+.input-wrapper input:focus {
+  outline: 0;
+
+  outline: 2px solid hsl(252, 6%, 83%);
+  outline-offset: 2px;
+}
+
+#submit {
+  padding: 12px;
+  background-color: hsl(7, 88%, 67%);
+  color: hsl(248, 70%, 10%);
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: hsl(7, 71%, 60%);
+}
+
+#submit:focus {
+  outline: 0;
+
+  outline: 2px solid hsl(252, 6%, 83%);
+  outline-offset: 2px;
+}
+
+#error {
+  display: none;
+  align-items: center;
+  gap: 2px;
+}
+
+#error p {
+  font-size: 12px;
+  color: hsl(7, 71%, 60%);
+}
+
+#error2 {
+  display: none;
+  align-items: center;
+  gap: 2px;
+}
+
+#error2 p {
+  font-size: 12px;
+  color: hsl(7, 71%, 60%);
+}
+
+#error3 {
+  display: none;
+  align-items: center;
+  gap: 2px;
+}
+
+#error3 p {
+  font-size: 12px;
+  color: hsl(7, 71%, 60%);
+}
+
+#preview-img {
+  max-width: 50px;
+  max-height: 50px;
+  border-radius: 12px;
+  border: 2px solid hsl(245, 15%, 58%);
+}
+
+#actionBtn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+#actionBtn button {
+  border: none;
+  background-color: hsla(252, 6%, 83%, 0.3);
+  padding: 6px;
+  color: hsl(252, 6%, 83%);
+  border-radius: 5px;
+  display: none;
+  cursor: pointer;
+}
+
+@media (max-width: 620px) {
+  .conatiner {
+    background-image: url(assets/images/pattern-circle.svg),
+      url(assets/images/pattern-squiggly-line-top.svg),
+      url(assets/images/pattern-lines.svg),
+      url(assets/images/pattern-circle.svg),
+      url(assets/images/pattern-squiggly-line-bottom-mobile-tablet.svg),
+      url(assets/images/background-mobile.png);
+    background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, no-repeat,
+      no-repeat;
+    background-position: 50px -60px, calc(100% - 20px) 20px, center,
+      calc(100% + 70px) 50%, left bottom, center;
+    background-size: 20px, 400px, auto, 150px, 100px, cover;
+  }
+
+  .heading-text {
+    margin-left: 16px;
+    margin-right: 16px;
+  }
+
+  form {
+    margin: 32px;
+  }
+
+  .input-wrapper {
+    width: auto;
+  }
+
+  .upload-container {
+    padding: 12px 24px 12px 24px;
+  }
+
+  #instructText {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 375px) {
+  h1 {
+    font-size: 36px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  .input-wrapper label {
+    font-size: 16px;
+  }
+}
